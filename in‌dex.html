@@ -1,0 +1,907 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Designly Nepal | Build Your Own Website</title>
+<meta name="description" content="Build your own professional website with Designly Nepal. No sub-license. No outsourcing. Direct website development in Nepal.">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #d5ad65;
+  --black: #090909;
+  --dark: #111111;
+  --white: #f8f6f1;
+  --gray: #a7a7a7;
+}
+
+* {margin:0;padding:0;box-sizing:border-box;}
+
+html {scroll-behavior:smooth;}
+
+body {
+  background:var(--black);
+  color:var(--white);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.6;
+}
+
+a {text-decoration:none;color:inherit;}
+
+.container {
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* NAVIGATION */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(9,9,9,.95);
+  border-bottom:1px solid #292929;
+  backdrop-filter:blur(15px);
+}
+
+nav {
+  min-height:78px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.logo {
+  font-size:25px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.logo span {color:var(--gold);}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:30px;
+  font-size:13px;
+  color:#ccc;
+}
+
+.nav-links a:hover {color:var(--gold);}
+
+.nav-btn {
+  border:1px solid var(--gold);
+  padding:11px 20px;
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+
+.hero {
+  min-height:680px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.65)),
+  url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.hero-content {
+  max-width:800px;
+  padding:110px 0;
+}
+
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:11px;
+  font-weight:700;
+  margin-bottom:25px;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(45px,7vw,85px);
+  line-height:1.08;
+  font-weight:500;
+}
+
+.hero h1 span {color:var(--gold);}
+
+.hero p {
+  color:#c2c2c2;
+  font-size:16px;
+  max-width:550px;
+  margin:28px 0;
+}
+
+.buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.btn {
+  display:inline-block;
+  padding:15px 27px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1px;
+  transition:.3s;
+}
+
+.btn-gold {
+  background:var(--gold);
+  color:#111;
+}
+
+.btn-gold:hover {
+  background:#f1d59e;
+  transform:translateY(-3px);
+}
+
+.btn-outline {
+  border:1px solid #777;
+  color:white;
+}
+
+.btn-outline:hover {
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+/* TRUST BAR */
+
+.trust {
+  border-top:1px solid #292929;
+  border-bottom:1px solid #292929;
+  padding:25px 0;
+  background:#101010;
+}
+
+.trust-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  text-align:center;
+  gap:15px;
+}
+
+.trust-item {
+  font-size:13px;
+  letter-spacing:1px;
+  font-weight:700;
+}
+
+.trust-item span {
+  display:block;
+  color:var(--gold);
+  font-size:11px;
+  margin-top:5px;
+  font-weight:400;
+}
+
+/* SECTION */
+
+section {padding:100px 0;}
+
+.section-title {
+  text-align: center;
+    font-family:'Playfair Display',serif;
+  font-size:clamp(35px,5vw,52px);
+  font-weight:400;
+  margin-bottom:15px;
+}
+
+.section-title span {color:var(--gold);}
+
+.section-intro {
+  color:var(--gray);
+  max-width:650px;
+  margin-bottom:50px;
+}
+    
+.section-title small {
+    font-size: 25px;
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-title h2 {
+    font-size: 48px;
+    margin-top: 10px;
+}
+
+.section-title p {
+    font-size: 20px;
+    color: var(--grey);
+    margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.about-image {
+  min-height:430px;
+  background:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85') center/cover;
+}
+
+.about-text p {
+  color:var(--gray);
+  margin:20px 0;
+}
+
+.highlight {
+  border-left:2px solid var(--gold);
+  padding:15px 20px;
+  margin-top:30px;
+  color:var(--gold);
+  font-size:17px;
+  font-family:'Playfair Display',serif;
+}
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.price-card {
+    background: black;
+    padding: 38px 30px;
+    border: 1px solid #e6dfd3;
+    border-radius: 5px;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px #00000012;
+}
+
+.price-card.featured {
+    background: var(--black);
+    color: white;
+    border: 1px solid var(--gold);
+}
+
+.price-card h3 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.price-card .tag {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.price-card .description {
+    color: var(--grey);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.price-card.featured .description {
+    color: #ccc;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.price-card li {
+    padding: 11px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.price-card.featured li {
+    border-color: #444;
+}
+
+.price-card li::before {
+    content: "✓";
+    color: var(--gold);
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.price-card .btn {
+    text-align: center;
+    margin-top: auto;
+}
+
+.price-card.featured .btn {
+    background: var(--gold);
+}
+
+/* SERVICES */
+
+.services {background:#101010;}
+
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.service-card {
+  background:#171717;
+  padding:35px 28px;
+  border:1px solid #292929;
+  transition:.3s;
+}
+
+.service-card:hover {
+  border-color:var(--gold);
+  transform:translateY(-6px);
+}
+
+.service-icon {
+  font-size:30px;
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+.service-card h3 {
+  font-size:19px;
+  margin-bottom:12px;
+}
+
+.service-card p {
+  font-size:13px;
+  color:var(--gray);
+}
+
+/* OWNERSHIP */
+
+.ownership-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.ownership-card {
+  padding:35px;
+  background:#141414;
+  border:1px solid #333;
+}
+
+.ownership-card h3 {
+  color:var(--gold);
+  font-size:23px;
+  margin-bottom:12px;
+}
+
+.ownership-card p {color:var(--gray);font-size:14px;}
+
+/* PROCESS */
+
+.process {
+  background:#101010;
+}
+
+.process-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.process-item {
+  border-top:1px solid var(--gold);
+  padding-top:20px;
+}
+
+.process-item strong {
+  font-family:'Playfair Display',serif;
+  color:var(--gold);
+  font-size:35px;
+}
+
+.process-item h3 {margin:12px 0;}
+
+.process-item p {
+  font-size:13px;
+  color:var(--gray);
+}
+
+/* CTA */
+
+.cta {
+  text-align:center;
+  background:
+  linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.92)),
+  url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85') center/cover;
+}
+
+.cta h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(38px,6vw,65px);
+  font-weight:500;
+  max-width:850px;
+  margin:0 auto 20px;
+}
+
+.cta h2 span {color:var(--gold);}
+
+.cta p {
+  color:#bbb;
+  margin-bottom:30px;
+}
+
+/* FOOTER */
+
+footer {
+  padding:55px 0 20px;
+  background:#070707;
+  border-top:1px solid #292929;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:40px;
+  padding-bottom:40px;
+}
+
+footer p, footer a {
+  color:#999;
+  font-size:13px;
+}
+
+footer h4 {margin-bottom:18px;color:var(--gold);}
+
+footer a {display:block;margin:10px 0;}
+
+.copyright {
+  border-top:1px solid #292929;
+  padding-top:20px;
+  text-align:center;
+  color:#777;
+  font-size:12px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px) {
+  .nav-links {display:none;}
+  .hero {min-height:600px;}
+  .trust-grid {grid-template-columns:1fr;}
+  .about-grid,.service-grid,.ownership-grid,
+  .process-grid,.footer-grid {grid-template-columns:1fr;}
+  section {padding:70px 0;}
+  .about-image {min-height:300px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+  <a href="#" class="logo">DESIGNLY<span>.</span></a>
+
+  <div class="nav-links">
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#ownership">OWNERSHIP</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+
+  <a href="#contact" class="nav-btn">GET STARTED ↗</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+
+<div class="eyebrow">WEBSITE DEVELOPMENT • NEPAL</div>
+
+<h1>
+Build Your Own<br>
+Website <span>With Us.</span>
+</h1>
+
+<p>
+Your business deserves more than just an online presence.
+Build a professional website with Designly Nepal and establish
+your own digital identity.
+</p>
+
+<div class="buttons">
+<a href="#contact" class="btn btn-gold">START YOUR PROJECT ↗</a>
+<a href="#services" class="btn btn-outline">EXPLORE SERVICES</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TRUST -->
+
+<div class="trust">
+<div class="container trust-grid">
+<div class="trust-item">
+NO SUB-LICENSE
+<span>Your own website project</span>
+</div>
+<div class="trust-item">
+NO OUTSOURCING
+<span>Direct development by our team</span>
+</div>
+<div class="trust-item">
+YOUR DIGITAL IDENTITY
+<span>Built around your business</span>
+</div>
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container about-grid">
+
+<div class="about-image"></div>
+
+<div class="about-text">
+<div class="eyebrow">ABOUT DESIGNLY NEPAL</div>
+<h2 class="section-title">Your Vision.<br><span>Our Development.</span></h2>
+
+<p>
+At Designly Nepal, we help individuals, entrepreneurs,
+and businesses establish a strong digital presence through
+professional website development.
+</p>
+
+<p>
+From personal blogs to business websites and online stores,
+we develop digital solutions designed around your needs.
+</p>
+
+<div class="highlight">
+"No sub-license. No outsourcing. Just direct website development."
+</div>
+
+<a href="#contact" class="btn btn-gold" style="margin-top:30px">
+LET'S BUILD TOGETHER ↗
+</a>
+</div>
+
+</div>
+</section>
+    
+<!-- PRICING -->    
+<section class="section" id="pricing">
+
+    <div class="section-title">
+        <small>OUR WEBSITE PACKAGES</small>
+        <h2>Choose Your Website</h2>
+        <p>Three solutions. One goal. Growing your business online.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+        <!-- PACKAGE 1 -->
+        <div class="price-card">
+            <div class="tag">PACKAGE 01 </div>
+            <h3>Free.NP / BLOG</h3>
+            <h3>Rs 25,000/-</h3>
+            <p class="description">
+                A simple online presence for individuals,
+                professionals and personal blogs.
+            </p>
+
+            <ul>
+                <li>Basic Information</li>
+                <li>Services</li>
+                <li>Free Photoshoot</li>
+                <li>Location & Contact</li>
+            </ul>
+
+            <a class="btn"
+               href="https://wa.me/9779810289644?text=Hello%20Designly%20Nepal%2C%20I%20am%20interested%20in%20the%20.NP%20%2F%20Blog%20package.">
+               GET STARTED →
+            </a>
+        </div>
+
+        <!-- PACKAGE 2 -->
+        <div class="price-card">
+            <div class="tag">PACKAGE 02</div>
+            <h3>STATIC WEBSITE</h3>
+            <h3>Rs 35,000/-</h3>
+            <p class="description">
+                A professional website to showcase
+                your company, services and products.
+            </p>
+
+            <ul>
+                <li>Online Store / Showcase</li>
+                <li>Services & Products</li>
+                 <li>Free Photoshoot</li>
+                <li>Location & Contact</li>
+            </ul>
+
+            <a class="btn"
+               href="https://wa.me/9779810289644?text=Hello%20Designly%20Nepal%2C%20I%20am%20interested%20in%20the%20Static%20Website%20package.">
+               GET STARTED →
+            </a>
+        </div>
+
+        <!-- PACKAGE 3 -->
+        <div class="price-card featured">
+            <div class="tag">PACKAGE 03 • BUSINESS</div>
+            <h3>E-COMMERCE</h3>
+            <h3>Rs 95,000/-</h3>
+            <p class="description">
+                Start selling online with a dedicated
+                shopping experience for your customers.
+            </p>
+
+            <ul>
+                <li>Online Store</li>
+                <li>Payment Buttons</li>
+                 <li>Free Photoshoot</li>
+                <li>Services & Products</li>
+                <li>Location & Contact</li>
+            </ul>
+
+            <a class="btn"
+               href="https://wa.me/9779810289644?text=Hello%20Designly%20Nepal%2C%20I%20am%20interested%20in%20the%20E-commerce%20package.">
+               GET STARTED →
+            </a>
+            
+        </div>
+
+  
+    </div>
+    
+     <div class="section-title">
+      
+        <h2>All Packages Included Free Studio Photoshoot For Required Images</h2>
+    
+    </div>
+</section>    
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+<div class="container">
+
+<div class="eyebrow">WHAT WE BUILD</div>
+<h2 class="section-title">Our Website <span>Solutions.</span></h2>
+<p class="section-intro">
+The right website for every idea, profession, and business.
+</p>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-icon">✦</div>
+<h3>Personal Websites</h3>
+<p>Personal portfolios, blogs, resumes and professional profiles.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">◈</div>
+<h3>Business Websites</h3>
+<p>Corporate websites, company profiles and professional business platforms.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">▣</div>
+<h3>E-Commerce Websites</h3>
+<p>Online shopping platforms to showcase and sell your products.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">⌘</div>
+<h3>Educational Websites</h3>
+<p>Websites for schools, colleges, institutes and educational organizations.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">◇</div>
+<h3>Hospitality Websites</h3>
+<p>Websites for hotels, restaurants, resorts and travel agencies.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">✧</div>
+<h3>Custom Websites</h3>
+<p>Tailor-made website solutions according to your unique requirements.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- OWNERSHIP -->
+
+<section id="ownership">
+<div class="container">
+
+<div class="eyebrow">A BETTER WAY TO BUILD</div>
+<h2 class="section-title">Your Website.<br><span>Your Control.</span></h2>
+<p class="section-intro">
+We believe your digital presence should be built with transparency
+and clear ownership arrangements.
+</p>
+
+<div class="ownership-grid">
+
+<div class="ownership-card">
+<h3>01. No Sub-License.</h3>
+<p>
+We don't sell you a restricted third-party website license.
+Your project is developed with clear agreements about ownership,
+access, and usage rights.
+</p>
+</div>
+
+<div class="ownership-card">
+<h3>02. No Outsourcing.</h3>
+<p>
+Work directly with Designly Nepal. We handle website development
+through our own team instead of passing your project to an
+unrelated third-party developer.
+</p>
+</div>
+
+<div class="ownership-card">
+<h3>03. Direct Communication.</h3>
+<p>
+Discuss your requirements, share your ideas and communicate
+directly with the people working on your website.
+</p>
+</div>
+
+<div class="ownership-card">
+<h3>04. Built For Your Business.</h3>
+<p>
+Get a website designed around your brand, services,
+business goals and customer experience.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+<div class="container">
+
+<div class="eyebrow">SIMPLE PROCESS</div>
+<h2 class="section-title">From Idea to <span>Online.</span></h2>
+<p class="section-intro">Getting your website started is simple.</p>
+
+<div class="process-grid">
+
+<div class="process-item">
+<strong>01</strong>
+<h3>Share Your Idea</h3>
+<p>Tell us about your business and website requirements.</p>
+</div>
+
+<div class="process-item">
+<strong>02</strong>
+<h3>Plan & Design</h3>
+<p>We plan the layout, appearance and functionality.</p>
+</div>
+
+<div class="process-item">
+<strong>03</strong>
+<h3>Develop</h3>
+<p>Our team builds and tests your website.</p>
+</div>
+
+<div class="process-item">
+<strong>04</strong>
+<h3>Go Live</h3>
+<p>Launch your website and establish your online presence.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta" id="contact">
+<div class="container">
+
+<div class="eyebrow">YOUR ONLINE JOURNEY STARTS HERE</div>
+
+<h2>Stop Waiting.<br><span>Start Building.</span></h2>
+
+<p>
+Have a business idea? Need a website?
+Let's turn your vision into a digital reality.
+</p>
+
+<div class="buttons" style="justify-content:center">
+<a href="https://wa.me/9779800000000" class="btn btn-gold">
+CONTACT US ON WHATSAPP ↗
+</a>
+<a href="mailto:info@designlynepal.com" class="btn btn-outline">
+SEND AN EMAIL
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+<div class="logo">DESIGNLY<span>.</span></div>
+<p style="margin-top:18px;max-width:350px">
+Build your own website with us.
+Professional website development for individuals,
+startups and businesses in Nepal.
+</p>
+</div>
+
+<div>
+<h4>QUICK LINKS</h4>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#ownership">Our Approach</a>
+</div>
+
+<div>
+<h4>GET IN TOUCH</h4>
+<a href="#contact">Kathmandu, Nepal</a>
+<a href="mailto:info@designlynepal.com">Email Us</a>
+<a href="https://wa.me/9779800000000">WhatsApp</a>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 Designly Nepal. All Rights Reserved.
+<br>
+Build Your Own Website With Us.
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>
