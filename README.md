@@ -1,4 +1,4 @@
-# BibhushanTimalsina
+# timalsinabibhushan.com.np
 
 ■■■ index.html
 
