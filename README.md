@@ -1,4 +1,4 @@
-# BibhushanTimalsina
+# BibhushanTimalsina/
 
 ■■■ index.html
 
