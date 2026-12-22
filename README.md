@@ -1,4 +1,4 @@
-# timalsinabibhushan.com.np
+# timalsinabibhushan.com.np/
 
 ■■■ index.html
 
