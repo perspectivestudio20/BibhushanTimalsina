@@ -254,90 +254,112 @@ section {padding:100px 0;}
   font-size:17px;
   font-family:'Playfair Display',serif;
 }
+/* PRICING */
 .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    max-width: 1200px;
-    margin: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 22px;
+    max-width: 1120px;
+    margin: 0 auto;
 }
-
 .price-card {
-    background: black;
-    padding: 38px 30px;
-    border: 1px solid #e6dfd3;
-    border-radius: 5px;
-    transition: .3s;
+    position: relative;
+    background: linear-gradient(155deg, #171717, #0d0d0d);
+    padding: 34px 30px 30px;
+    border: 1px solid #343434;
+    border-radius: 12px;
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
 }
-
 .price-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
     border-color: var(--gold);
-    box-shadow: 0 15px 35px #00000012;
+    box-shadow: 0 18px 45px #0008;
 }
-
 .price-card.featured {
-    background: var(--black);
-    color: white;
     border: 1px solid var(--gold);
+    background: linear-gradient(155deg, #242016, #101010 72%);
+    box-shadow: 0 12px 36px #0006;
 }
-
-.price-card h3 {
-    font-size: 25px;
-    margin: 12px 0;
-}
-
 .price-card .tag {
     color: var(--gold);
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-bottom: 13px;
 }
-
+.price-card h3 {
+    font-size: clamp(20px, 2vw, 25px);
+    line-height: 1.25;
+    margin: 0 0 10px;
+    color: var(--white);
+}
+.price-card .price {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px, 2.5vw, 34px);
+    font-weight: 600;
+    margin: 3px 0 14px;
+    white-space: nowrap;
+}
 .price-card .description {
-    color: var(--grey);
+    color: var(--gray);
     font-size: 14px;
-    margin-bottom: 25px;
+    line-height: 1.7;
+    min-height: 72px;
+    margin-bottom: 18px;
 }
-
-.price-card.featured .description {
-    color: #ccc;
-}
-
 .price-card ul {
     list-style: none;
-    margin-bottom: 30px;
+    margin: 0 0 28px;
     flex-grow: 1;
 }
-
 .price-card li {
-    padding: 11px 0;
-    border-bottom: 1px solid #eee;
-    font-size: 14px;
+    color: #e7e4dd;
+    padding: 10px 0;
+    border-bottom: 1px solid #ffffff18;
+    font-size: 13px;
 }
-
-.price-card.featured li {
-    border-color: #444;
-}
-
 .price-card li::before {
     content: "✓";
     color: var(--gold);
     margin-right: 10px;
-    font-weight: bold;
+    font-weight: 700;
 }
-
 .price-card .btn {
+    display: block;
+    width: 100%;
     text-align: center;
     margin-top: auto;
 }
-
 .price-card.featured .btn {
     background: var(--gold);
+    color: #111;
 }
-
+.pricing-note {
+    max-width: 1120px;
+    margin: 26px auto 0;
+    padding: 16px 20px;
+    text-align: center;
+    color: var(--gold);
+    background: #d5ad6510;
+    border: 1px solid #d5ad6540;
+    border-radius: 8px;
+    font-size: 13px;
+    letter-spacing: .2px;
+}
+@media (max-width: 900px) {
+    .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .price-card.featured { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+    .pricing-grid { grid-template-columns: 1fr; gap: 16px; }
+    .price-card, .price-card.featured { grid-column: auto; padding: 28px 24px; }
+    .price-card .description { min-height: 0; }
+}
 /* SERVICES */
 
 .services {background:#101010;}
@@ -614,7 +636,7 @@ LET'S BUILD TOGETHER ↗
         <div class="price-card">
             <div class="tag">PACKAGE 01 </div>
             <h3>Free.NP / BLOG</h3>
-            <h3>Rs 25,000/-</h3>
+            <div class="price">Rs 25,000/-</div>
             <p class="description">
                 A simple online presence for individuals,
                 professionals and personal blogs.
@@ -637,7 +659,7 @@ LET'S BUILD TOGETHER ↗
         <div class="price-card">
             <div class="tag">PACKAGE 02</div>
             <h3>STATIC WEBSITE</h3>
-            <h3>Rs 35,000/-</h3>
+            <div class="price">Rs 35,000/-</div>
             <p class="description">
                 A professional website to showcase
                 your company, services and products.
@@ -660,7 +682,7 @@ LET'S BUILD TOGETHER ↗
         <div class="price-card featured">
             <div class="tag">PACKAGE 03 • BUSINESS</div>
             <h3>E-COMMERCE</h3>
-            <h3>Rs 95,000/-</h3>
+            <div class="price">Rs 95,000/-</div>
             <p class="description">
                 Start selling online with a dedicated
                 shopping experience for your customers.
