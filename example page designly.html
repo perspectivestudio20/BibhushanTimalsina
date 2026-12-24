@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Examples | Magazine Perspective</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.button-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 85px;
+    background: #111;
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: 1px solid #111;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.button-grid a:hover {
+    background: #fff;
+    color: #111;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #888;
+    letter-spacing: 1px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .button-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .button-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .button-grid a {
+        min-height: 70px;
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>MAGAZINE PERSPECTIVE</h1>
+    <p class="subtitle">EXPLORE OUR EXAMPLES</p>
+
+    <div class="button-grid">
+
+        <a href="https://timalsinabibhushan.com.np/adit-fashion-demo.html" target="_blank">Adit fashion</a>
+        <a href="https://timalsinabibhushan.com.np/aksara-demo.html" target="_blank">Aksara</a>
+        <a href="https://timalsinabibhushan.com.np/b-closet-demo.html" target="_blank">B CLOSET</a>
+        <a href="https://timalsinabibhushan.com.np/bulwark-la-demo.html" target="_blank">BULWARK</a>
+
+        <a href="https://magazineperspective.com/" target="_blank">Example 5</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 6</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 7</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 8</a>
+
+        <a href="https://magazineperspective.com/" target="_blank">Example 9</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 10</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 11</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 12</a>
+
+        <a href="https://magazineperspective.com/" target="_blank">Example 13</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 14</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 15</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 16</a>
+
+        <a href="https://magazineperspective.com/" target="_blank">Example 17</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 18</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 19</a>
+        <a href="https://magazineperspective.com/" target="_blank">Example 20</a>
+
+    </div>
+
+    <footer>
+        © MAGAZINE PERSPECTIVE
+    </footer>
+
+</div>
+
+</body>
+</html>
